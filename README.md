@@ -1,22 +1,53 @@
-```
-       /\        /\
-      /  \      /  \
-     /    \____/    \
-    |                |
-    |   o        o   |
-    |      \__/      |
-     \              /
-      \    ____    /
-       \________/
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1!+Eu+sou+o+Daniel;Junior+Python+Developer;Automation+%E2%80%A2+Web+Scraping+%E2%80%A2+Data;Python+%E2%80%A2+n8n+%E2%80%A2+FastAPI+%E2%80%A2+Robot+Framework;A+semente+permanece" alt="Typing SVG" />
+</p>
 
-████     █    █   █  █████  █████  █
-█   █   █ █   ██  █    █    █      █
-█   █  █████  █ █ █    █    ████   █
-█   █  █   █  █  ██    █    █      █
-████   █   █  █   █  █████  █████  █████
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Daniel-DSN&style=flat-square&color=58A6FF" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Daniel-DSN?style=social" alt="GitHub followers" />
+</p>
 
-Junior Python Developer — Automation, Web Scraping & Data
 ```
+   *          .--.                *
+        *    (    )      *
+   *          '--'           *
+        *            *
+              //\\                //\\
+              //\\                //\\
+            //    \\            //    \\
+            //    \\            //    \\
+          //        \\________//        \\
+          //        \\________//        \\
+        ||                                ||
+        ||                                ||
+        ||      oo                oo      ||
+        ||      oo                oo      ||
+        ||            \\____//            ||
+        ||            \\____//            ||
+          \\                            //
+          \\                            //
+            \\        ________        //
+            \\        ________        //
+              \\________________//
+              \\________________//
+```
+
+<table>
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=Daniel-DSN&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-DSN&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" /></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Daniel-DSN&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg">
+  <img alt="github contribution grid snake animation" src="dist/github-snake.svg">
+</picture>
 
 ```
 $ whoami
@@ -26,6 +57,8 @@ mape/  pricehawk/  leadharvest/  sheetforge/  watchpulse/  fileflow/
 $ cat agora.txt
 building automation demos, looking for remote Python work
 ```
+
+## Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688)
@@ -73,4 +106,12 @@ Independent Python developer since January 2026, building practical automation f
 - [Contra](https://contra.com/daniel_da_silva_nonato_5dmj6equ) — automation services for small businesses
 
 ---
+```
+  _  _
+ ( \/ )
+  \  /
+   \/
+   ||
+   ||
+```
 > *A semente permanece.*
