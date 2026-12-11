@@ -1,6 +1,42 @@
-# Daniel Nonato
+```
+       /\        /\
+      /  \      /  \
+     /    \____/    \
+    |                |
+    |   o        o   |
+    |      \__/      |
+     \              /
+      \    ____    /
+       \________/
 
-**Junior Python Developer — Automation, Web Scraping & Data**
+████     █    █   █  █████  █████  █
+█   █   █ █   ██  █    █    █      █
+█   █  █████  █ █ █    █    ████   █
+█   █  █   █  █  ██    █    █      █
+████   █   █  █   █  █████  █████  █████
+
+Junior Python Developer — Automation, Web Scraping & Data
+```
+
+```
+$ whoami
+daniel — junior python developer from Brazil
+$ ls ~/projetos
+mape/  pricehawk/  leadharvest/  sheetforge/  watchpulse/  fileflow/
+$ cat agora.txt
+building automation demos, looking for remote Python work
+```
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688)
+![n8n](https://img.shields.io/badge/n8n-automation-EA4B71)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-00C0B5)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A)
+![SQLite](https://img.shields.io/badge/SQLite-003B57)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF)
+
+## About
 
 Independent Python developer since January 2026, building practical automation for small businesses: scrapers that respect the sites they read, spreadsheets that clean themselves, and bots that watch things so people don't have to.
 
@@ -35,3 +71,6 @@ Independent Python developer since January 2026, building practical automation f
 
 - [LinkedIn](https://www.linkedin.com/in/daniel-da-silva-nonato-4a9ba8418/)
 - [Contra](https://contra.com/daniel_da_silva_nonato_5dmj6equ) — automation services for small businesses
+
+---
+> *A semente permanece.*
