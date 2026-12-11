@@ -43,12 +43,6 @@
   <img src="https://streak-stats.demolab.com?user=Daniel-DSN&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg">
-  <img alt="github contribution grid snake animation" src="dist/github-snake.svg">
-</picture>
-
 ```
 $ whoami
 daniel — junior python developer from Brazil
